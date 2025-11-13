@@ -3,7 +3,6 @@ import { createAlert } from '../utils/createAlert.js';
 
 // Central event emitter for sightings. Keep this file minimal and ESM-safe.
 export const sightingEvents = new EventEmitter();
-// Attach listener for newly added sightings. Listener should not throw.
 sightingEvents.on('sighting-added', (payload) => {
 	try {
 		createAlert(payload);
