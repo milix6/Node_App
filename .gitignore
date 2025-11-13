@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+.DS_Store
+.vscode/
+coverage/
+logs/
+*.log
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Optional: ignore local data if you don't want it in the repo
+# data/
